@@ -1,0 +1,16 @@
+!_TAG_FILE_FORMAT	2	/extended format; --format=1 will not append ;" to lines/
+!_TAG_FILE_SORTED	1	/0=unsorted, 1=sorted, 2=foldcase/
+!_TAG_PROGRAM_AUTHOR	Darren Hiebert	/dhiebert@users.sourceforge.net/
+!_TAG_PROGRAM_NAME	Exuberant Ctags	//
+!_TAG_PROGRAM_URL	http://ctags.sourceforge.net	/official site/
+!_TAG_PROGRAM_VERSION	5.8	//
+a_single_name_already_lowered	/Users/tof/Coding/title/src/main.rs	/^    fn a_single_name_already_lowered() {$/;"	f
+a_single_name_with_nonsense_chars	/Users/tof/Coding/title/src/main.rs	/^    fn a_single_name_with_nonsense_chars() {$/;"	f
+a_single_name_with_nonsense_chars_vrepeated	/Users/tof/Coding/title/src/main.rs	/^    fn a_single_name_with_nonsense_chars_vrepeated() {$/;"	f
+a_single_name_with_uppercase_letters	/Users/tof/Coding/title/src/main.rs	/^    fn a_single_name_with_uppercase_letters() {$/;"	f
+copy_to_clipboard	/Users/tof/Coding/title/src/main.rs	/^fn copy_to_clipboard(text: &str) -> Result<(), Box<dyn Error>> {$/;"	f
+main	/Users/tof/Coding/title/src/main.rs	/^fn main() {$/;"	f
+several_args	/Users/tof/Coding/title/src/main.rs	/^    fn several_args() {$/;"	f
+single_letter_non_sense	/Users/tof/Coding/title/src/main.rs	/^    fn single_letter_non_sense() {$/;"	f
+slugify	/Users/tof/Coding/title/src/main.rs	/^fn slugify(text: &str) -> String {$/;"	f
+title	/Users/tof/Coding/title/src/main.rs	/^fn title<I, S>(args: I) -> String$/;"	f
